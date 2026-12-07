@@ -1,0 +1,19 @@
+{
+  "name": "DARNIX LIFE MANAGER",
+  "short_name": "Darnix Life",
+  "description": "Personal Finance, Budgets, Savings, Goals & Life Operating System",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070b18",
+  "theme_color": "#7c5cff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
